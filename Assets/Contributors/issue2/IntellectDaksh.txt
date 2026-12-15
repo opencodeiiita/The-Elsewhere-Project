@@ -1,0 +1,19 @@
+﻿1. Design Explanation
+
+I focused on Visual Hierarchy, Law of Proximity, Consistency, and Contrast so the interface stays readable at 640x360 without crowding the scene.
+
+- Visual Hierarchy: The Room takes up the largest area (432x236) on the top-left so the player's eyes go straight to the environment and hotspots before looking at the side controls.
+- Law of Proximity: Related controls are grouped tightly together. The Dialogue Box sits right below the Room so reading speech doesn't pull your gaze far from the scene, while the Visitor's Panel (Inventory, Solve, Map) sits directly above the 6 Action buttons on the right.
+- Consistency: All panels share the same dark charcoal-indigo surface, thin aged-brass borders, and uniform 8px spacing grid. Switching between Inventory, Solve, and Map only swaps the interior of the right panel so the layout never jumps.
+- Contrast: Warm parchment text (#ECE4D2) and brass highlights (#CEA866) stand out clearly against the dark slate surfaces, making the active tab, active action verb, and current map floor immediately obvious.
+
+2. Interface Rationale
+
+- Room (432x236, top-left): Sized in a widescreen ratio so hallways, doors, and interactable props have room to breathe. A small location tag sits in the top-left corner and interactive hotspots use a high-contrast brass pill.
+- Dialogue Box (432x100, bottom-left): Anchored directly beneath the room with a dedicated character portrait frame on the left and clear speaker name + dialogue text on the right.
+- Visitor's Panel (184x236, top-right): Houses all three tabs (Inventory with 6 equal slots in a 2x3 grid, Solve with a clean vertical clue list, and Map with Ward header, Floors list, and dedicated Up/Down navigation buttons).
+- Actions (184x100, bottom-right): A compact 2x3 grid for Examine, Use, Talk, Take, Open, and Move so every verb is one click away from the inventory and room without covering the viewport.
+
+3. Figma Link
+
+https://www.figma.com/design/5wgarL4r59KfnTpaNW49qx
