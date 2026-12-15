@@ -1,0 +1,15 @@
+# Visitor Entry — Parv Arhatia (@parvarh26)
+
+## 1. The Visitor — Who Are You?
+You can call me Parv (GitHub: @parvarh26). I'm a 2nd-year B.Tech CSE student at Chandigarh University exploring open-source engineering, full-stack development, and AI/ML tools—always excited to see how interactive systems and worlds fit together under the hood.
+
+## 2. The Player — What Do You Love?
+- Favourite game / world: I've always loved immersive, atmospheric worlds—growing up with *Harry Potter* (the Hogwarts mysteries, hidden rooms, and puzzle-box logic) and classic *Pokemon* adventures (*Charizard* fan for life) made puzzle-driven exploration feel magical.
+- Favourite mechanic: Environmental storytelling and interconnected puzzle locks where examining small details across rooms unlocks a new path you noticed ten minutes earlier.
+- Sound & atmosphere: Ambient soundscapes that react subtly to tension and discovery instead of crowding the screen.
+
+## 3. The Future — Anything You're Looking Forward To?
+I enjoy keeping an eye on indie narrative-puzzle projects and developer-crafted worlds where mood, pacing, and clever interaction loops matter more than spectacle.
+
+## 4. The Unexplained — Tell Us More
+I'm drawn to settings that feel quietly lived-in—old corridors, cryptic guestbooks, and hidden mechanisms waiting for someone curious enough to examine every corner. Excited to explore *The Elsewhere Project* during OpenCode'26!
