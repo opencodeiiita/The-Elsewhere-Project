@@ -1,0 +1,17 @@
+Design Explanation
+
+I used contrast, proximity, alignment and consistency
+to create a clear and atmospheric gameplay interface.
+Dark backgrounds with golden accents give the interface
+a mysterious appearance.
+
+Interface Rationale
+
+The room is the largest section to keep the environment
+as the main focus. The dialogue box is directly below it
+for easy reading. The visitor panel groups Inventory,
+Solve and Map into one area. The six action buttons are
+placed below the visitor panel for convenient access.
+
+Figma Link:
+https://www.figma.com/design/IU0vENuBU54uLzIuXfYJpu/Untitled?node-id=1-2&t=D22KhkuvSp5j8wd1-1
