@@ -1,0 +1,32 @@
+## Entry : 0x-codes-ss
+
+[ 1. THE VISITOR — Who Are You? ]
+Name / Handle: Shivansh Singh (0x-code-ss)
+
+About Me:
+I'm a first-year B.Tech IT student who spends a lot of time tinkering with code, solving algorithmic problems in C++, and diving into Capture The Flag (CTF) cybersecurity puzzles. On the creative side, I've been exploring web development (React and CSS animations) and video editing on the side. Always curious about how things work under the hood—whether it's a web app, a Linux terminal, or a game.
+
+
+[ 2. THE PLAYER — What Do You Love? ]
+Favourite Game & Why:
+Free Fire — I love the fast-paced intensity of matches and the rush of pulling off clutch plays, especially landing clean headshots and snapping up Gloo Walls at just the right moment.
+
+Favourite Gameplay Mechanic:
+Instant feedback mechanics—things like crisp hit-markers, sharp audio cues, and responsive movement that make every action feel snappy and rewarding the millisecond you press a button.
+
+Favourite Composer / Soundtrack:
+The nostalgic 2016 Free Fire soundtrack holds a special place for me—instant throwback every time I hear it. Outside of game OSTs, I always keep coming back to Seedhe Maut. Their energy, sharp lyricism, and hard-hitting beats hit differently, making them perfect background music whether I'm grinding out matches, coding late at night, or tackling tough problems.
+
+
+[ 3. THE FUTURE — Anything You're Looking Forward To? ]
+Upcoming Games / The Game Awards 2026:
+Keeping an open mind on the gaming side for now and letting the next great release surprise me. I'm especially interested in exploring more indie games and discovering smaller, creative projects with unique ideas and vibes.
+
+
+[ 4. THE UNEXPLAINED — Tell Us More ]
+I enjoy the thrill of breaking down puzzles—whether that's hunting down flags in a CTF challenge, grinding problems on Codeforces, or figuring out why a tricky bug is happening. Outside of tech and gaming, I'm really looking forward to the lineup of upcoming anime dropping in 2027—can't wait to see what new stories and sequels hit the screen next year!
+
+I'm excited to contribute to The Elsewhere Project, learn from the community, and see what strange corners of this building get built next.
+
+Glad to sign the guestbook! 🚀
+— 0x-code-ss
