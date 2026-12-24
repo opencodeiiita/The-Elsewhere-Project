@@ -1,0 +1,15 @@
+THE VISITOR
+
+I'm Raghul Jaganathan, a second-year Computer Science student at R.M.K. College of Engineering and Technology. I also study at the foundation level of IIT Madras's BS in Data Science and Applications. I enjoy programming and building interactive web projects.
+
+THE PLAYER
+
+My pick for this guestbook is Portal 2. I like puzzles that introduce a mechanic and then let you combine it with earlier ideas. Its ambient sound design also makes each room feel distinct.
+
+THE FUTURE
+
+I'm curious to see how the project builds new rooms and puzzles from reusable systems. I'd like to learn more about game development by contributing.
+
+THE UNEXPLAINED
+
+Outside coding, I enjoy strength training. I like working on projects where small improvements add up over time.
